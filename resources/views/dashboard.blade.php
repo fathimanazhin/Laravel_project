@@ -5,7 +5,7 @@
 </head>
 <body>
 
-<h1>Welcome to Dashboard</h1>
+<h2>Laravel Login Project Dashboard</h2>
 
 <a href="/login">Logout</a>
 
