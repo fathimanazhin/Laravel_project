@@ -11,7 +11,7 @@
 
 @csrf
 
-<input type="text" name="username" placeholder="Username" required>
+<input type="text" name="email">
 
 <br><br>
 
