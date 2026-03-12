@@ -2,26 +2,29 @@
 <html>
 <head>
 <title>Login</title>
+
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+
 </head>
 <body>
 
-<h2>Login Page</h2>
+<div class="container">
+
+<h2>Login</h2>
 
 <form method="POST" action="/login">
 
 @csrf
 
-<input type="text" name="email">
-
-<br><br>
+<input type="text" name="email" placeholder="Email" required>
 
 <input type="password" name="password" placeholder="Password" required>
-
-<br><br>
 
 <button type="submit">Login</button>
 
 </form>
+
+</div>
 
 </body>
 </html>

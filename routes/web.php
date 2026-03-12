@@ -2,13 +2,14 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\ProductController;
 
-Route::get('/', function () {
-    return redirect('/login');
-});
+Route::resource('products', ProductController::class);
 
-Route::get('/login',[AuthController::class,'showLogin']);
+Route::get('/', [AuthController::class, 'showLogin']);
 
-Route::post('/login',[AuthController::class,'login']);
+Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
 
-Route::get('/dashboard',[AuthController::class,'dashboard']);
+Route::post('/login', [AuthController::class, 'login']);
+
+Route::get('/dashboard', [AuthController::class, 'dashboard']);

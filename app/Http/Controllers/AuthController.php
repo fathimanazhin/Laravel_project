@@ -13,18 +13,18 @@ class AuthController extends Controller
     }
 
     public function login(Request $request)
-{
-    $user = DB::table('users')
+    {
+        $user = DB::table('users')
             ->where('email', $request->email)
             ->where('password', $request->password)
             ->first();
 
-    if($user){
-        return redirect('/dashboard');
-    } else {
-        return "Invalid Login";
+        if ($user) {
+            return redirect('/dashboard');
+        } else {
+            return "Invalid Login";
+        }
     }
-}
 
     public function dashboard()
     {

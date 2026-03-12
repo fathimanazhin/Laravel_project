@@ -2,12 +2,21 @@
 <html>
 <head>
 <title>Dashboard</title>
+
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+
 </head>
 <body>
 
-<h2>Laravel Login Project Dashboard</h2>
+<div class="dashboard">
 
-<a href="/login">Logout</a>
+<h2>Welcome to Dashboard</h2>
+
+<p>You are successfully logged in.</p>
+
+<a href="/login" class="logout">Logout</a>
+
+</div>
 
 </body>
 </html>
