@@ -1,22 +1,49 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Dashboard</title>
+@extends('layouts.admin')
 
-<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+@section('content')
+<div class="container-fluid">
+    <h2 class="mt-4 mb-4">Dashboard</h2>
 
-</head>
-<body>
+    <div class="row">
+        <!-- Customers Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Customers</h5>
+                    <p class="card-text">{{ $customers }}</p>
+                </div>
+            </div>
+        </div>
 
-<div class="dashboard">
+        <!-- Products Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Products</h5>
+                    <p class="card-text">{{ $products }}</p>
+                </div>
+            </div>
+        </div>
 
-<h2>Welcome to Dashboard</h2>
+        <!-- Orders Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Orders</h5>
+                    <p class="card-text">{{ $orders }}</p>
+                </div>
+            </div>
+        </div>
 
-<p>You are successfully logged in.</p>
-
-<a href="/login" class="logout">Logout</a>
-
+        <!-- Revenue Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-danger mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Revenue</h5>
+                    <p class="card-text">₹{{ number_format($revenue, 2) }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
-
-</body>
-</html>
+@endsection

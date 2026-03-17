@@ -12,13 +12,13 @@
 
 <h2>Login</h2>
 
-<form method="POST" action="/login">
+<form method="POST" action="/login" autocomplete="off">
 
 @csrf
 
-<input type="text" name="email" placeholder="Email" required>
+<input type="text" name="email" placeholder="Email" required autocomplete="off">
 
-<input type="password" name="password" placeholder="Password" required>
+<input type="password" name="password" placeholder="Password" required autocomplete="new-password">
 
 <button type="submit">Login</button>
 
